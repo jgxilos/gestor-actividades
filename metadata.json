@@ -1,0 +1,6 @@
+{
+  "name": "Gestión de Formularios — Estaca Valencia Los Sauces",
+  "description": "Sistema de gestión, edición sincronizada e impresión de formularios de Plan de Actividad y Solicitud de Pago para organizaciones auxiliares.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

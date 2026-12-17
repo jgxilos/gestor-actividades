@@ -1,0 +1,744 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vista previa e impresión — Gestión de Formularios – Estaca Valencia Los Sauces</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="10ddd8005d34d5dd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A5F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#001C3B',
+        'primary-hover': '#133155',
+        'accent': '#C9A227',
+        'on-accent': '#171000',
+        'accent-container': '#FFEFCE',
+        'on-accent-container': '#3D2E00',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-variant': '#F1F5F9',
+        'on-surface-variant': '#475569',
+        'surface-readonly': '#EFF4F9',
+        'on-surface-readonly': '#334155',
+        'outline': '#CBD5E1',
+        'outline-variant': '#E2E8F0',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+        'info': '#1D4ED8',
+        'on-info': '#FFFFFF',
+        'info-container': '#DBEAFE',
+        'on-info-container': '#1E3A8A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md-mobile': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col">
+
+  <!-- Barra superior fija -->
+  <header class="h-16 bg-surface border-b border-outline-variant sticky top-0 z-30 px-gutter-lg flex items-center justify-between gap-gutter-md">
+    <div class="flex items-center gap-gutter-sm">
+      <div class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center relative shrink-0">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance</span>
+        <span class="w-2 h-2 rounded-full bg-accent absolute -top-0.5 -right-0.5 ring-2 ring-surface" aria-hidden="true"></span>
+      </div>
+      <div class="flex flex-col">
+        <span class="font-headline text-title-md text-primary leading-tight">Gestión de Formularios</span>
+        <span class="font-label text-label-sm text-on-surface-variant">Estaca Valencia Los Sauces</span>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-gutter-md">
+      <div class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-variant border border-outline-variant">
+        <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Guardado reciente" class="inline-block w-2 h-2 rounded-full bg-success"></span>
+        <span class="font-label text-label-sm text-on-surface-variant">Guardado hace 2 min</span>
+      </div>
+
+      <button type="button" class="flex items-center gap-2.5 pl-2 pr-3 py-1.5 rounded-full hover:bg-surface-variant transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <span class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container font-label text-label-md font-semibold flex items-center justify-center">CM</span>
+        <div class="text-left hidden md:block">
+          <p class="font-label text-label-md text-on-surface leading-tight">Carlos Mendoza</p>
+          <p class="font-label text-label-sm text-on-surface-variant leading-tight">Barrio Morón</p>
+        </div>
+        <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">expand_more</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="flex flex-1 min-h-screen">
+    <!-- Barra lateral izquierda -->
+    <aside class="hidden lg:flex w-64 shrink-0 bg-surface border-r border-outline-variant min-h-screen flex-col justify-between p-gutter-md">
+      <nav aria-label="Navegación principal" class="flex flex-col gap-1">
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_note</span>
+          <span>Plan de Actividad</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+          <span>Solicitud de Pago</span>
+        </a>
+        <a href="#" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg font-semibold">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">print</span>
+          <span>Vista previa e impresión</span>
+        </a>
+      </nav>
+
+      <div class="p-3 rounded-lg bg-surface-readonly border border-dashed border-outline">
+        <p class="font-label text-label-sm font-medium text-on-surface-readonly">Unidad activa</p>
+        <p class="font-body text-body-md text-on-surface font-medium mt-0.5">Barrio Morón</p>
+        <p class="font-label text-label-sm text-on-surface-variant">Estaca Valencia Los Sauces</p>
+      </div>
+    </aside>
+
+    <!-- Área de contenido principal -->
+    <main class="flex-1 min-w-0 p-gutter-lg">
+      <div class="max-w-6xl mx-auto flex flex-col gap-gutter-md">
+
+        <!-- Encabezado y acciones -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <h1 class="font-headline text-headline-lg text-primary">Vista previa e impresión</h1>
+            <p class="font-body text-body-md text-on-surface-variant">Revisa el formato oficial antes de imprimir o guardar como PDF.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" class="inline-flex items-center gap-2 px-gutter-md py-2 rounded bg-transparent text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+              <span>Volver a editar</span>
+            </button>
+            <button type="button" class="inline-flex items-center gap-2 px-gutter-md py-2 rounded bg-surface text-primary border border-outline hover:bg-surface-variant font-label text-label-lg">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">picture_as_pdf</span>
+              <span>Exportar PDF</span>
+            </button>
+            <button type="button" class="inline-flex items-center gap-2 px-gutter-md py-2 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">print</span>
+              <span>Imprimir</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Banner de advertencia por campo obligatorio vacío -->
+        <div role="alert" class="flex flex-wrap items-center justify-between gap-3 px-gutter-md py-3 rounded-lg bg-warning-container border border-warning/30 text-on-warning-container">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">warning</span>
+            <p class="font-body text-body-md">
+              <strong>Atención:</strong> Falta completar <em>Responsables de la actividad</em> en Plan de Actividad antes de la impresión final.
+            </p>
+          </div>
+          <a href="#" class="font-label text-label-md font-semibold underline hover:opacity-80">Ir a completar</a>
+        </div>
+
+        <!-- Selector segmentado -->
+        <div class="flex items-center justify-between flex-wrap gap-3">
+          <div class="inline-flex rounded-lg bg-surface-variant p-1 border border-outline-variant" role="tablist">
+            <button type="button" id="seg-ambos" onclick="setPreviewTab(&#39;ambos&#39;)" class="px-4 py-1.5 rounded bg-surface text-primary font-label text-label-md font-semibold shadow-sm">Ambos</button>
+            <button type="button" id="seg-plan" onclick="setPreviewTab(&#39;plan&#39;)" class="px-4 py-1.5 rounded text-on-surface-variant hover:text-on-surface font-label text-label-md font-medium">Plan de Actividad</button>
+            <button type="button" id="seg-pago" onclick="setPreviewTab(&#39;pago&#39;)" class="px-4 py-1.5 rounded text-on-surface-variant hover:text-on-surface font-label text-label-md font-medium">Solicitud de Pago</button>
+          </div>
+          <span class="font-label text-label-sm text-on-surface-variant">Mostrando 2 páginas · Formato Carta (8.5 × 11 in)</span>
+        </div>
+
+        <!-- Layout de Previsualización + Panel de Opciones -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Área central tipo hoja de papel -->
+          <div class="lg:col-span-8 bg-surface-variant p-gutter-lg rounded-lg border border-outline-variant flex flex-col items-center gap-gutter-lg">
+
+            <!-- Hoja 1: Plan de Actividad (Página 1) -->
+            <div id="sheet-plan" class="w-full flex flex-col items-center gap-gutter-lg">
+              <article class="w-full max-w-[700px] bg-surface border border-outline-variant shadow-md p-8 text-on-surface flex flex-col gap-3.5 text-label-sm">
+                <header class="text-center pb-1">
+                  <h2 class="font-headline text-title-lg font-bold italic uppercase tracking-wide text-on-surface">PLAN DE ACTIVIDAD</h2>
+                </header>
+
+                <!-- Encabezado Estaca / Organización / Barrio / Fecha -->
+                <div class="grid grid-cols-2 gap-x-6 gap-y-1.5">
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-semibold shrink-0">Estaca:</span>
+                    <span class="flex-1 border-b border-on-surface pb-0.5">Valencia, Venezuela - Los Sauces</span>
+                  </div>
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-semibold shrink-0">Organización:</span>
+                    <span class="flex-1 border-b border-on-surface pb-0.5">Sociedad de Socorro</span>
+                  </div>
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-semibold shrink-0">Barrio:</span>
+                    <span class="flex-1 border-b border-on-surface pb-0.5">Morón</span>
+                  </div>
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-semibold shrink-0">Fecha de actividad:</span>
+                    <span class="flex-1 border-b border-on-surface pb-0.5 font-mono">24/01/2027</span>
+                  </div>
+                </div>
+
+                <!-- Propósito Sagrado -->
+                <div class="flex flex-col gap-1 pt-1">
+                  <p><span class="font-bold">PROPÓSITO <span class="underline">SAGRADO</span> de la actividad</span> (para satisfacer las necesidades espirituales y temporales de los participantes):</p>
+                  <p class="border-b border-on-surface pb-0.5">Fortalecer a las hermanas y familias del Barrio Morón mediante un taller práctico de autosuficiencia del hogar y preparación temporal.</p>
+                  <div class="border-b border-on-surface h-4"></div>
+                </div>
+
+                <!-- Meta(s): Lista vertical de 10 casillas -->
+                <div class="flex flex-col gap-1 pt-1">
+                  <p class="font-bold">META(S):</p>
+                  <div class="flex flex-col gap-0.5 pl-3">
+                    <p class="flex items-start gap-2"><span class="font-mono font-bold shrink-0">[X]</span><span>Fortalecer/apoyar a la familia en aprender/vivir el Evangelio</span></p>
+                    <p class="flex items-start gap-2"><span class="font-mono font-bold shrink-0">[X]</span><span>Fortalecer el testimonio y fomentar el progreso personal</span></p>
+                    <p class="flex items-start gap-2"><span class="font-mono shrink-0">[ ]</span><span class="text-primary">Perfeccionar a los Santos</span></p>
+                    <p class="flex items-start gap-2"><span class="font-mono shrink-0">[ ]</span><span>Proporcionar servicio significativo a otras personas</span></p>
+                    <p class="flex items-start gap-2"><span class="font-mono shrink-0">[ ]</span><span>Ofrecer oportunidades de aplicar los principios del Evangelio y sentir apoyo al vivirlos</span></p>
+                    <p class="flex items-start gap-2"><span class="font-mono shrink-0">[ ]</span><span>Adquirir/desarrollar aptitudes físicas, sociales, de liderazgo/comunicación, y de las artes culturales</span></p>
+                    <p class="flex items-start gap-2"><span class="font-mono shrink-0">[ ]</span><span>Fomentar la unidad de los miembros y no miembros (actividades espirituales, culturales, atléticos, sociales)</span></p>
+                    <p class="flex items-start gap-2"><span class="font-mono shrink-0">[ ]</span><span class="text-primary">Proclamad el Evangelio</span></p>
+                    <p class="flex items-start gap-2"><span class="font-mono font-bold shrink-0">[X]</span><span>Proporcionar oportunidades para extender una mano de amistad a los que no sean miembros, a los que sean miembros nuevos y a los que sean menos activos</span></p>
+                    <p class="flex items-start gap-2"><span class="font-mono shrink-0">[ ]</span><span class="text-primary">Redimir a los muertos</span></p>
+                  </div>
+                </div>
+
+                <!-- Asistentes y Responsables -->
+                <div class="flex flex-col gap-1.5 pt-1">
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-semibold shrink-0">Total estimado de asistentes (investigadores, conversos, menos activos):</span>
+                    <span class="flex-1 border-b border-on-surface pb-0.5 font-mono">45</span>
+                  </div>
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-semibold shrink-0">Responsables de la actividad:</span>
+                    <span class="flex-1 border-b border-on-surface pb-0.5 text-error italic">Pendiente por completar</span>
+                  </div>
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-semibold shrink-0">Responsables limpieza capilla:</span>
+                    <span class="flex-1 border-b border-on-surface pb-0.5">Clase de Sociedad de Socorro (Grupo B)</span>
+                  </div>
+                </div>
+
+                <!-- Plan de Presupuesto -->
+                <div class="pt-1 flex flex-col gap-1.5">
+                  <h3 class="text-center font-headline text-body-md font-bold italic">PLAN DE PRESUPUESTO <span class="font-normal underline">(Antes de la actividad)</span></h3>
+                  <div class="w-full overflow-x-auto">
+                    <table class="w-full text-left border border-on-surface border-collapse">
+                      <thead>
+                        <tr class="border-b border-on-surface">
+                          <th colspan="3" class="px-2 py-1 text-center font-bold uppercase">GASTOS ANTICIPADOS</th>
+                        </tr>
+                        <tr class="border-b border-on-surface bg-surface-variant/40">
+                          <th class="px-2 py-1 border-r border-on-surface w-16 text-center font-semibold">Cantidad</th>
+                          <th class="px-2 py-1 border-r border-on-surface font-semibold">Descripción (invitaciones, equipos, incentivos, servicios, refrigerio)</th>
+                          <th class="px-2 py-1 w-28 text-center font-semibold">Importe</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr class="border-b border-on-surface">
+                          <td class="px-2 py-1 border-r border-on-surface font-mono text-center">45</td>
+                          <td class="px-2 py-1 border-r border-on-surface">Refrigerio ligero (jugos y galletas)</td>
+                          <td class="px-2 py-1 font-mono text-right">Bs. 2.250,00</td>
+                        </tr>
+                        <tr class="border-b border-on-surface">
+                          <td class="px-2 py-1 border-r border-on-surface font-mono text-center">1</td>
+                          <td class="px-2 py-1 border-r border-on-surface">Material impreso e invitaciones</td>
+                          <td class="px-2 py-1 font-mono text-right">Bs. 1.600,00</td>
+                        </tr>
+                        <tr class="border-b border-on-surface h-6"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                        <tr class="border-b border-on-surface h-6"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                        <tr class="border-b border-on-surface h-6"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                      </tbody>
+                      <tfoot>
+                        <tr class="font-bold">
+                          <td colspan="2" class="px-2 py-1 border-r border-on-surface text-right">TOTAL de gastos <span class="italic">ANTICIPADOS</span></td>
+                          <td class="px-2 py-1 font-mono text-right">Bs. 3.850,00</td>
+                        </tr>
+                      </tfoot>
+                    </table>
+                  </div>
+                </div>
+
+                <!-- Firmas -->
+                <div class="pt-2 flex flex-col gap-3">
+                  <p class="text-center font-bold italic">FIRMAS</p>
+                  <div class="grid grid-cols-3 gap-6 text-center">
+                    <div><div class="border-b border-on-surface h-5 mb-1"></div><span class="font-semibold">Comprador</span></div>
+                    <div><div class="border-b border-on-surface h-5 mb-1"></div><span class="font-semibold">Líder de la organización auxiliar</span></div>
+                    <div><div class="border-b border-on-surface h-5 mb-1"></div><span class="font-semibold">Obispo / Presidente</span></div>
+                  </div>
+                </div>
+                <div class="text-right font-mono text-mono-sm pt-1">1</div>
+              </article>
+
+              <!-- Hoja 2: Plan de Actividad (Página 2 - Rendición de Cuentas) -->
+              <article class="w-full max-w-[700px] bg-surface border border-outline-variant shadow-md p-8 text-on-surface flex flex-col gap-3.5 text-label-sm">
+                <header class="text-center pb-1">
+                  <h2 class="font-headline text-title-lg font-bold italic uppercase tracking-wide text-on-surface">PLAN DE ACTIVIDAD</h2>
+                </header>
+
+                <div class="grid grid-cols-2 gap-x-6 gap-y-1.5">
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-semibold shrink-0">Estaca:</span>
+                    <span class="flex-1 border-b border-on-surface pb-0.5">Valencia, Venezuela - Los Sauces</span>
+                  </div>
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-semibold shrink-0">Organización:</span>
+                    <span class="flex-1 border-b border-on-surface pb-0.5">Sociedad de Socorro</span>
+                  </div>
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-semibold shrink-0">Barrio:</span>
+                    <span class="flex-1 border-b border-on-surface pb-0.5">Morón</span>
+                  </div>
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-semibold shrink-0">Fecha de actividad:</span>
+                    <span class="flex-1 border-b border-on-surface pb-0.5 font-mono">24/01/2027</span>
+                  </div>
+                </div>
+
+                <h3 class="text-center font-headline text-body-md font-bold italic pt-1">RENDICIÓN DE CUENTAS <span class="font-normal">(concluida la actividad)</span></h3>
+
+                <p class="leading-snug">
+                  <span class="font-bold underline">NOTA:</span> La persona quien firma será responsable de presentar los comprobantes de gastos adquiridos
+                  <span class="font-bold italic underline">dentro de un tiempo de 7 días MÁXIMOS después de concluida la actividad.</span>
+                  (Se advierte que <span class="underline">no se aprobará</span> ningún presupuesto sin haber presentado comprobantes de la actividad anterior.)
+                </p>
+
+                <div class="flex flex-col gap-1.5">
+                  <div class="flex items-baseline gap-1.5 max-w-xs">
+                    <span class="font-semibold shrink-0">Total que asistieron:</span>
+                    <span class="flex-1 border-b border-on-surface h-4"></span>
+                  </div>
+                  <div class="flex items-baseline gap-1.5 max-w-lg">
+                    <span class="font-semibold shrink-0">Pagado a</span>
+                    <span class="flex-1 border-b border-on-surface h-4"></span>
+                  </div>
+                  <div class="grid grid-cols-2 gap-6 max-w-lg">
+                    <div class="flex items-baseline gap-1.5">
+                      <span class="font-semibold shrink-0">Cheque Nº</span>
+                      <span class="flex-1 border-b border-on-surface h-4"></span>
+                    </div>
+                    <div class="flex items-baseline gap-1.5">
+                      <span class="font-semibold shrink-0">Monto:</span>
+                      <span class="flex-1 border-b border-on-surface h-4"></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="w-full overflow-x-auto pt-1">
+                  <table class="w-full text-left border border-on-surface border-collapse">
+                    <thead>
+                      <tr class="border-b border-on-surface">
+                        <th colspan="5" class="px-2 py-1 text-center font-bold uppercase">GASTOS ACTUALES</th>
+                      </tr>
+                      <tr class="border-b border-on-surface bg-surface-variant/40 text-center">
+                        <th class="px-2 py-1 border-r border-on-surface font-semibold">Comprobante</th>
+                        <th class="px-2 py-1 border-r border-on-surface font-semibold">Concepto</th>
+                        <th class="px-2 py-1 border-r border-on-surface font-semibold">Fecha de pago</th>
+                        <th class="px-2 py-1 border-r border-on-surface font-semibold">Proveedor</th>
+                        <th class="px-2 py-1 font-semibold">Monto</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr class="border-b border-on-surface h-6"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                      <tr class="border-b border-on-surface h-6"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                      <tr class="border-b border-on-surface h-6"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                      <tr class="border-b border-on-surface h-6"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                      <tr class="border-b border-on-surface h-6"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                    </tbody>
+                    <tfoot>
+                      <tr class="font-bold">
+                        <td colspan="4" class="px-2 py-1 border-r border-on-surface text-right">TOTAL de gastos <span class="italic">ACTUALES</span></td>
+                        <td class="px-2 py-1 font-mono text-right">Bs. 0,00</td>
+                      </tr>
+                    </tfoot>
+                  </table>
+                </div>
+
+                <div class="pt-2 flex flex-col gap-3">
+                  <p class="text-center font-bold italic">FIRMAS</p>
+                  <div class="grid grid-cols-3 gap-6 text-center">
+                    <div><div class="border-b border-on-surface h-5 mb-1"></div><span class="font-semibold">Comprador</span></div>
+                    <div><div class="border-b border-on-surface h-5 mb-1"></div><span class="font-semibold">Líder de la organización auxiliar</span></div>
+                    <div><div class="border-b border-on-surface h-5 mb-1"></div><span class="font-semibold">Obispo / Presidente</span></div>
+                  </div>
+                </div>
+                <div class="text-right font-mono text-mono-sm pt-1">2</div>
+              </article>
+            </div>
+
+            <!-- Hoja 3: Formulario de Solicitud/Aprobación de Pago (2 formularios de media página Carta en la misma hoja, idéntico al PDF) -->
+            <article id="sheet-pago" class="w-full max-w-[700px] bg-surface border border-outline-variant shadow-md p-6 text-on-surface flex flex-col gap-3 text-[11px] leading-tight">
+              <!-- Media página superior -->
+              <div class="flex flex-col">
+                <div class="grid grid-cols-2 border-2 border-on-surface">
+                  <div class="bg-surface-variant px-2 py-1 font-headline font-bold text-body-md border-r-2 border-on-surface">Formulario de Solicitud/Aprobación de Pago</div>
+                  <div class="px-2 py-1 font-headline font-bold text-body-md text-error text-right">Adjuntar los recibos y facturas de respaldo</div>
+                </div>
+
+                <div class="w-full overflow-x-auto">
+                  <table class="w-full border-x border-b border-on-surface border-collapse">
+                    <tbody>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold w-28">Nombre de la organización:</td>
+                        <td colspan="2" class="px-1.5 py-0.5 border-r border-on-surface">Sociedad de Socorro</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold w-32">Nombre y Apellido del Líder:</td>
+                        <td colspan="2" class="px-1.5 py-0.5">Elena Rodríguez de Pérez</td>
+                      </tr>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Propósito del gasto:</td>
+                        <td colspan="3" class="px-1.5 py-0.5 border-r border-on-surface">Taller práctico de autosuficiencia del hogar y preparación temporal.</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Monto de adelanto:</td>
+                        <td class="px-1.5 py-0.5 font-mono text-right">Bs. 4.000,00</td>
+                      </tr>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Firma del Obispo:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface w-24"></td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface"><span class="font-semibold">Fecha:</span> <span class="font-mono">18/01/2027</span></td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Nombre del Cobrador:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface">Elena Rodríguez</td>
+                        <td class="px-1.5 py-0.5"><span class="font-semibold">Fecha:</span> <span class="font-mono">18/01/2027</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="w-full overflow-x-auto">
+                  <table class="w-full border-x border-b border-on-surface border-collapse">
+                    <thead>
+                      <tr class="border-b border-on-surface text-center font-semibold">
+                        <th class="px-1.5 py-0.5 border-r border-on-surface w-28">Proveedor</th>
+                        <th class="px-1.5 py-0.5 border-r border-on-surface">Nombre del producto o servicio</th>
+                        <th class="px-1.5 py-0.5 border-r border-on-surface w-14">Cantidad</th>
+                        <th class="px-1.5 py-0.5 border-r border-on-surface w-20">Precio Estimado</th>
+                        <th class="px-1.5 py-0.5 w-20">Precio Real</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface">Dist. Los Sauces</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface">Combo de galletas y jugos</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">45</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">Bs. 2.250,00</td>
+                        <td class="px-1.5 py-0.5 font-mono text-right">Bs. 2.250,00</td>
+                      </tr>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface">Papelería Central</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface">Guías impresas a color</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">20</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">Bs. 800,00</td>
+                        <td class="px-1.5 py-0.5 font-mono text-right">Bs. 800,00</td>
+                      </tr>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface">Comercial Morón</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface">Insumos para demostración práctica</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">4</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">Bs. 800,00</td>
+                        <td class="px-1.5 py-0.5 font-mono text-right">Bs. 800,00</td>
+                      </tr>
+                      <tr class="border-b border-on-surface h-4"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                      <tr class="border-b border-on-surface h-4"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                      <tr class="border-b border-on-surface h-4"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                      <tr class="border-b border-on-surface h-4"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                      <tr class="border-b border-on-surface font-bold">
+                        <td colspan="2" class="px-1.5 py-0.5 border-r border-on-surface text-right">Totales:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface bg-surface-variant"></td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">Bs. 3.850,00</td>
+                        <td class="px-1.5 py-0.5 font-mono text-right">Bs. 3.850,00</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="bg-surface-variant border-x border-b border-on-surface px-2 py-0.5 text-center font-bold">
+                  Reconciliación del Adelanto Después de la Compra
+                </div>
+
+                <div class="w-full overflow-x-auto">
+                  <table class="w-full border-x border-b border-on-surface border-collapse">
+                    <tbody>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold w-28">Monto de adelanto:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right w-24">Bs. 4.000,00</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold w-44">Firma del secretario del Barrio:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface w-24"></td>
+                        <td class="px-1.5 py-0.5 font-semibold">Fecha:</td>
+                      </tr>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Total de gastos:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">Bs. 3.850,00</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Firma del cobrador:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface"></td>
+                        <td class="px-1.5 py-0.5 font-semibold">Fecha:</td>
+                      </tr>
+                      <tr>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Saldo debido:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right font-bold">Bs. 150,00</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Revisión del auditor de Estaca:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface"></td>
+                        <td class="px-1.5 py-0.5 font-semibold">Fecha:</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- Línea divisoria de corte a mitad de página Carta -->
+              <div class="border-t border-dashed border-on-surface-variant my-0.5"></div>
+
+              <!-- Media página inferior (copia completa idéntica al formato original) -->
+              <div class="flex flex-col">
+                <div class="grid grid-cols-2 border-2 border-on-surface">
+                  <div class="bg-surface-variant px-2 py-1 font-headline font-bold text-body-md border-r-2 border-on-surface">Formulario de Solicitud/Aprobación de Pago</div>
+                  <div class="px-2 py-1 font-headline font-bold text-body-md text-error text-right">Adjuntar los recibos y facturas de respaldo</div>
+                </div>
+
+                <div class="w-full overflow-x-auto">
+                  <table class="w-full border-x border-b border-on-surface border-collapse">
+                    <tbody>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold w-28">Nombre de la organización:</td>
+                        <td colspan="2" class="px-1.5 py-0.5 border-r border-on-surface">Sociedad de Socorro</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold w-32">Nombre y Apellido del Líder:</td>
+                        <td colspan="2" class="px-1.5 py-0.5">Elena Rodríguez de Pérez</td>
+                      </tr>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Propósito del gasto:</td>
+                        <td colspan="3" class="px-1.5 py-0.5 border-r border-on-surface">Taller práctico de autosuficiencia del hogar y preparación temporal.</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Monto de adelanto:</td>
+                        <td class="px-1.5 py-0.5 font-mono text-right">Bs. 4.000,00</td>
+                      </tr>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Firma del Obispo:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface w-24"></td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface"><span class="font-semibold">Fecha:</span> <span class="font-mono">18/01/2027</span></td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Nombre del Cobrador:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface">Elena Rodríguez</td>
+                        <td class="px-1.5 py-0.5"><span class="font-semibold">Fecha:</span> <span class="font-mono">18/01/2027</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="w-full overflow-x-auto">
+                  <table class="w-full border-x border-b border-on-surface border-collapse">
+                    <thead>
+                      <tr class="border-b border-on-surface text-center font-semibold">
+                        <th class="px-1.5 py-0.5 border-r border-on-surface w-28">Proveedor</th>
+                        <th class="px-1.5 py-0.5 border-r border-on-surface">Nombre del producto o servicio</th>
+                        <th class="px-1.5 py-0.5 border-r border-on-surface w-14">Cantidad</th>
+                        <th class="px-1.5 py-0.5 border-r border-on-surface w-20">Precio Estimado</th>
+                        <th class="px-1.5 py-0.5 w-20">Precio Real</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface">Dist. Los Sauces</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface">Combo de galletas y jugos</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">45</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">Bs. 2.250,00</td>
+                        <td class="px-1.5 py-0.5 font-mono text-right">Bs. 2.250,00</td>
+                      </tr>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface">Papelería Central</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface">Guías impresas a color</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">20</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">Bs. 800,00</td>
+                        <td class="px-1.5 py-0.5 font-mono text-right">Bs. 800,00</td>
+                      </tr>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface">Comercial Morón</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface">Insumos para demostración práctica</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">4</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">Bs. 800,00</td>
+                        <td class="px-1.5 py-0.5 font-mono text-right">Bs. 800,00</td>
+                      </tr>
+                      <tr class="border-b border-on-surface h-4"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                      <tr class="border-b border-on-surface h-4"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                      <tr class="border-b border-on-surface h-4"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                      <tr class="border-b border-on-surface h-4"><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td class="border-r border-on-surface"></td><td></td></tr>
+                      <tr class="border-b border-on-surface font-bold">
+                        <td colspan="2" class="px-1.5 py-0.5 border-r border-on-surface text-right">Totales:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface bg-surface-variant"></td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">Bs. 3.850,00</td>
+                        <td class="px-1.5 py-0.5 font-mono text-right">Bs. 3.850,00</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="bg-surface-variant border-x border-b border-on-surface px-2 py-0.5 text-center font-bold">
+                  Reconciliación del Adelanto Después de la Compra
+                </div>
+
+                <div class="w-full overflow-x-auto">
+                  <table class="w-full border-x border-b border-on-surface border-collapse">
+                    <tbody>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold w-28">Monto de adelanto:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right w-24">Bs. 4.000,00</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold w-44">Firma del secretario del Barrio:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface w-24"></td>
+                        <td class="px-1.5 py-0.5 font-semibold">Fecha:</td>
+                      </tr>
+                      <tr class="border-b border-on-surface">
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Total de gastos:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right">Bs. 3.850,00</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Firma del cobrador:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface"></td>
+                        <td class="px-1.5 py-0.5 font-semibold">Fecha:</td>
+                      </tr>
+                      <tr>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Saldo debido:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-mono text-right font-bold">Bs. 150,00</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface font-semibold">Revisión del auditor de Estaca:</td>
+                        <td class="px-1.5 py-0.5 border-r border-on-surface"></td>
+                        <td class="px-1.5 py-0.5 font-semibold">Fecha:</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Panel lateral de opciones de impresión -->
+          <aside class="lg:col-span-4 bg-surface rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md sticky top-20">
+            <h2 class="font-headline text-title-lg text-on-surface border-b border-outline-variant pb-2">Opciones de impresión</h2>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Tamaño de página</span>
+              <select class="w-full rounded border border-outline bg-surface px-3 py-2 font-body text-body-md">
+                <option selected>Carta (Letter · 8.5 × 11 in)</option>
+                <option>A4 (210 × 297 mm)</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Orientación</span>
+              <select class="w-full rounded border border-outline bg-surface px-3 py-2 font-body text-body-md">
+                <option selected>Vertical (Retrato)</option>
+                <option>Horizontal</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Márgenes</span>
+              <select class="w-full rounded border border-outline bg-surface px-3 py-2 font-body text-body-md">
+                <option selected>Estándar (15 mm)</option>
+                <option>Estrechos (10 mm)</option>
+              </select>
+            </label>
+
+            <label class="flex items-center gap-2.5 pt-1 cursor-pointer">
+              <input type="checkbox" checked class="rounded border-outline text-primary focus:ring-primary">
+              <span class="font-body text-body-md text-on-surface">Incluir ambos formularios en el mismo PDF</span>
+            </label>
+
+            <button type="button" class="mt-2 w-full inline-flex items-center justify-center gap-2 px-gutter-md py-3 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg font-semibold shadow-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">print</span>
+              <span>Imprimir / Guardar como PDF</span>
+            </button>
+          </aside>
+
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function setPreviewTab(tab) {
+      const plan = document.getElementById('sheet-plan');
+      const pago = document.getElementById('sheet-pago');
+      const btns = {
+        ambos: document.getElementById('seg-ambos'),
+        plan: document.getElementById('seg-plan'),
+        pago: document.getElementById('seg-pago')
+      };
+      plan.hidden = (tab === 'pago');
+      pago.hidden = (tab === 'plan');
+      Object.keys(btns).forEach(k => {
+        btns[k].className = k === tab
+          ? 'px-4 py-1.5 rounded bg-surface text-primary font-label text-label-md font-semibold shadow-sm'
+          : 'px-4 py-1.5 rounded text-on-surface-variant hover:text-on-surface font-label text-label-md font-medium';
+      });
+    }
+  </script>
+
+
+</body></html>

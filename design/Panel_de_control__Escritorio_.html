@@ -1,0 +1,482 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de control — Gestión de Formularios – Estaca Valencia Los Sauces</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="10ddd8005d34d5dd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A5F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#001C3B',
+        'primary-hover': '#133155',
+        'accent': '#C9A227',
+        'on-accent': '#171000',
+        'accent-container': '#FFEFCE',
+        'on-accent-container': '#3D2E00',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-variant': '#F1F5F9',
+        'on-surface-variant': '#475569',
+        'surface-readonly': '#EFF4F9',
+        'on-surface-readonly': '#334155',
+        'outline': '#CBD5E1',
+        'outline-variant': '#E2E8F0',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+        'info': '#1D4ED8',
+        'on-info': '#FFFFFF',
+        'info-container': '#DBEAFE',
+        'on-info-container': '#1E3A8A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md-mobile': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col">
+
+  <!-- Barra superior fija -->
+  <header class="h-16 bg-surface border-b border-outline-variant sticky top-0 z-30 px-gutter-lg flex items-center justify-between gap-gutter-md">
+    <div class="flex items-center gap-gutter-sm">
+      <div class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center relative shrink-0">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance</span>
+        <span class="w-2 h-2 rounded-full bg-accent absolute -top-0.5 -right-0.5 ring-2 ring-surface" aria-hidden="true"></span>
+      </div>
+      <div class="flex flex-col">
+        <span class="font-headline text-title-md text-primary leading-tight">Gestión de Formularios</span>
+        <span class="font-label text-label-sm text-on-surface-variant">Estaca Valencia Los Sauces</span>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-gutter-md">
+      <div class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-variant border border-outline-variant">
+        <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Guardado reciente" class="inline-block w-2 h-2 rounded-full bg-success"></span>
+        <span class="font-label text-label-sm text-on-surface-variant">Guardado hace 2 min</span>
+      </div>
+
+      <button type="button" class="flex items-center gap-2.5 pl-2 pr-3 py-1.5 rounded-full hover:bg-surface-variant transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <span class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container font-label text-label-md font-semibold flex items-center justify-center">CM</span>
+        <div class="text-left hidden md:block">
+          <p class="font-label text-label-md text-on-surface leading-tight">Carlos Mendoza</p>
+          <p class="font-label text-label-sm text-on-surface-variant leading-tight">Barrio Morón</p>
+        </div>
+        <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">expand_more</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="flex flex-1 min-h-screen">
+    <!-- Barra lateral izquierda -->
+    <aside class="hidden lg:flex w-64 shrink-0 bg-surface border-r border-outline-variant min-h-screen flex-col justify-between p-gutter-md">
+      <nav aria-label="Navegación principal" class="flex flex-col gap-1">
+        <a href="#" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg font-semibold">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_note</span>
+          <span>Plan de Actividad</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+          <span>Solicitud de Pago</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">print</span>
+          <span>Vista previa e impresión</span>
+        </a>
+      </nav>
+
+      <div class="p-3 rounded-lg bg-surface-readonly border border-dashed border-outline">
+        <p class="font-label text-label-sm font-medium text-on-surface-readonly">Unidad activa</p>
+        <p class="font-body text-body-md text-on-surface font-medium mt-0.5">Barrio Morón</p>
+        <p class="font-label text-label-sm text-on-surface-variant">Estaca Valencia Los Sauces</p>
+      </div>
+    </aside>
+
+    <!-- Área de contenido principal -->
+    <main class="flex-1 min-w-0 p-gutter-lg lg:p-gutter-xl">
+      <div class="max-w-5xl mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- Encabezado de página -->
+        <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+          <div>
+            <h1 class="font-headline text-headline-lg text-primary">Panel de control</h1>
+            <p class="font-body text-body-lg text-on-surface-variant mt-1">
+              Gestiona, revisa e imprime los formularios de Plan de Actividad y Solicitud de Pago.
+            </p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-primary text-on-primary hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Nuevo registro</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Fila de 4 tarjetas KPI -->
+        <section aria-label="Indicadores principales" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Borradores activos</h2>
+              <span class="w-9 h-9 rounded bg-warning-container text-on-warning-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_document</span>
+              </span>
+            </header>
+            <div>
+              <p data-design-text-token="display-lg" class="font-display text-display-lg tabular-nums text-on-surface">4</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant mt-1">En edición actual</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Formularios completos</h2>
+              <span class="w-9 h-9 rounded bg-success-container text-on-success-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">task_alt</span>
+              </span>
+            </header>
+            <div>
+              <p data-design-text-token="display-lg" class="font-display text-display-lg tabular-nums text-on-surface">12</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant mt-1">Validados este trimestre</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Listos para imprimir</h2>
+              <span class="w-9 h-9 rounded bg-primary-container text-on-primary-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">print</span>
+              </span>
+            </header>
+            <div>
+              <p data-design-text-token="display-lg" class="font-display text-display-lg tabular-nums text-on-surface">3</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant mt-1">Con firmas pendientes</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Última edición</h2>
+              <span class="w-9 h-9 rounded bg-accent-container text-on-accent-container inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">schedule</span>
+              </span>
+            </header>
+            <div>
+              <p data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Hace 2 min</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant mt-1">Sociedad de Socorro</p>
+            </div>
+          </article>
+        </section>
+
+        <!-- Tarjeta principal Acciones rápidas -->
+        <section aria-label="Acciones rápidas" class="bg-surface rounded-lg border border-outline-variant p-gutter-lg shadow-sm">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-title-lg text-on-surface">Acciones rápidas</h2>
+              <p class="font-body text-body-md text-on-surface-variant mt-0.5">
+                Los datos de organización y propósito se sincronizan automáticamente entre ambos formularios.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-2 px-gutter-md py-2.5 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_circle</span>
+                <span data-design-text-token="label-lg">Nuevo registro</span>
+              </button>
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-2 px-gutter-md py-2.5 rounded bg-surface text-primary border border-outline hover:bg-surface-variant font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit_note</span>
+                <span data-design-text-token="label-lg">Continuar borrador</span>
+              </button>
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-2 px-gutter-md py-2.5 rounded bg-surface text-primary border border-outline hover:bg-surface-variant font-label text-label-lg transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">print</span>
+                <span data-design-text-token="label-lg">Vista previa e impresión</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Lista / Tabla de registros recientes -->
+        <section aria-label="Registros recientes" class="bg-surface rounded-lg border border-outline-variant shadow-sm overflow-hidden">
+          <div class="px-gutter-lg py-gutter-md border-b border-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-headline text-title-lg text-on-surface">Registros recientes</h2>
+              <p class="font-body text-body-md text-on-surface-variant">Actividades y solicitudes de pago del Barrio Morón</p>
+            </div>
+            <div class="inline-flex rounded bg-surface-variant p-1 border border-outline-variant" role="tablist" aria-label="Vista de registros">
+              <button type="button" id="tab-data" role="tab" aria-selected="true" onclick="toggleDashboardState(&#39;data&#39;)" class="px-3 py-1 rounded-sm bg-surface text-on-surface font-label text-label-sm font-medium shadow-sm">Con registros (4)</button>
+              <button type="button" id="tab-empty" role="tab" aria-selected="false" onclick="toggleDashboardState(&#39;empty&#39;)" class="px-3 py-1 rounded-sm text-on-surface-variant hover:text-on-surface font-label text-label-sm font-medium">Estado vacío</button>
+            </div>
+          </div>
+
+          <!-- Estado con datos -->
+          <div id="records-table-view" data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface-variant border-b border-outline-variant">
+                <tr>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant">Organización</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant">Fecha de actividad</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant">Completitud</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant">Estado</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-variant text-right">Acciones</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-variant">
+                <tr class="hover:bg-surface-variant/60 transition-colors duration-state-change">
+                  <td class="px-gutter-md py-3.5">
+                    <div class="flex flex-col gap-1">
+                      <span class="inline-flex w-fit items-center px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm font-medium">Sociedad de Socorro</span>
+                      <span class="font-body text-body-md text-on-surface">Taller de autosuficiencia y hogar</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md tabular-nums text-on-surface-variant">24/01/2027</td>
+                  <td class="px-gutter-md py-3.5">
+                    <div class="flex items-center gap-2 min-w-[120px]">
+                      <div class="flex-1 h-2 rounded-full bg-surface-variant overflow-hidden">
+                        <div class="h-full bg-primary rounded-full" style="width: 85%"></div>
+                      </div>
+                      <span class="font-mono text-mono-sm tabular-nums text-on-surface-variant">85%</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container">
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">edit_note</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm font-medium">Borrador</span>
+                    </span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <div class="inline-flex items-center justify-end gap-1">
+                      <button type="button" aria-label="Editar registro" title="Editar" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-primary"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span></button>
+                      <button type="button" aria-label="Vista previa" title="Vista previa" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-primary"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span></button>
+                      <button type="button" aria-label="Imprimir" title="Imprimir" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-primary"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">print</span></button>
+                      <button type="button" aria-label="Eliminar" title="Eliminar" class="p-1.5 rounded text-on-surface-variant hover:bg-error-container hover:text-error"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span></button>
+                      <button type="button" aria-label="Más opciones" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">more_vert</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-surface-variant/60 transition-colors duration-state-change">
+                  <td class="px-gutter-md py-3.5">
+                    <div class="flex flex-col gap-1">
+                      <span class="inline-flex w-fit items-center px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm font-medium">Hombres Jóvenes</span>
+                      <span class="font-body text-body-md text-on-surface">Campamento de servicio y liderazgo</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md tabular-nums text-on-surface-variant">07/02/2027</td>
+                  <td class="px-gutter-md py-3.5">
+                    <div class="flex items-center gap-2 min-w-[120px]">
+                      <div class="flex-1 h-2 rounded-full bg-surface-variant overflow-hidden">
+                        <div class="h-full bg-info rounded-full" style="width: 100%"></div>
+                      </div>
+                      <span class="font-mono text-mono-sm tabular-nums text-on-surface-variant">100%</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <span data-component-id="badge-info" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-info-container text-on-info-container">
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">task_alt</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm font-medium">Completo</span>
+                    </span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <div class="inline-flex items-center justify-end gap-1">
+                      <button type="button" aria-label="Editar registro" title="Editar" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-primary"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span></button>
+                      <button type="button" aria-label="Vista previa" title="Vista previa" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-primary"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span></button>
+                      <button type="button" aria-label="Imprimir" title="Imprimir" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-primary"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">print</span></button>
+                      <button type="button" aria-label="Eliminar" title="Eliminar" class="p-1.5 rounded text-on-surface-variant hover:bg-error-container hover:text-error"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span></button>
+                      <button type="button" aria-label="Más opciones" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">more_vert</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-surface-variant/60 transition-colors duration-state-change">
+                  <td class="px-gutter-md py-3.5">
+                    <div class="flex flex-col gap-1">
+                      <span class="inline-flex w-fit items-center px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm font-medium">Primaria</span>
+                      <span class="font-body text-body-md text-on-surface">Día de actividades y manualidades</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md tabular-nums text-on-surface-variant">14/02/2027</td>
+                  <td class="px-gutter-md py-3.5">
+                    <div class="flex items-center gap-2 min-w-[120px]">
+                      <div class="flex-1 h-2 rounded-full bg-surface-variant overflow-hidden">
+                        <div class="h-full bg-success rounded-full" style="width: 100%"></div>
+                      </div>
+                      <span class="font-mono text-mono-sm tabular-nums text-on-surface-variant">100%</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-success-container text-on-success-container">
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm font-medium">Validado</span>
+                    </span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <div class="inline-flex items-center justify-end gap-1">
+                      <button type="button" aria-label="Editar registro" title="Editar" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-primary"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span></button>
+                      <button type="button" aria-label="Vista previa" title="Vista previa" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-primary"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span></button>
+                      <button type="button" aria-label="Imprimir" title="Imprimir" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-primary"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">print</span></button>
+                      <button type="button" aria-label="Eliminar" title="Eliminar" class="p-1.5 rounded text-on-surface-variant hover:bg-error-container hover:text-error"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span></button>
+                      <button type="button" aria-label="Más opciones" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">more_vert</span></button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-surface-variant/60 transition-colors duration-state-change">
+                  <td class="px-gutter-md py-3.5">
+                    <div class="flex flex-col gap-1">
+                      <span class="inline-flex w-fit items-center px-2.5 py-0.5 rounded-full bg-surface-variant text-on-surface-variant font-label text-label-sm font-medium">Cuórum de Élderes</span>
+                      <span class="font-body text-body-md text-on-surface">Jornada de ministración comunitaria</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-mono text-mono-md tabular-nums text-on-surface-variant">12/12/2026</td>
+                  <td class="px-gutter-md py-3.5">
+                    <div class="flex items-center gap-2 min-w-[120px]">
+                      <div class="flex-1 h-2 rounded-full bg-surface-variant overflow-hidden">
+                        <div class="h-full bg-primary rounded-full" style="width: 100%"></div>
+                      </div>
+                      <span class="font-mono text-mono-sm tabular-nums text-on-surface-variant">100%</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-md py-3.5">
+                    <span data-component-id="badge-printed" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-container text-on-primary-container">
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">print</span>
+                      <span data-design-text-token="label-sm" class="font-label text-label-sm font-medium">Impreso</span>
+                    </span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <div class="inline-flex items-center justify-end gap-1">
+                      <button type="button" aria-label="Editar registro" title="Editar" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-primary"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span></button>
+                      <button type="button" aria-label="Vista previa" title="Vista previa" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-primary"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span></button>
+                      <button type="button" aria-label="Imprimir" title="Imprimir" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-primary"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">print</span></button>
+                      <button type="button" aria-label="Eliminar" title="Eliminar" class="p-1.5 rounded text-on-surface-variant hover:bg-error-container hover:text-error"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span></button>
+                      <button type="button" aria-label="Más opciones" class="p-1.5 rounded text-on-surface-variant hover:bg-surface-variant"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">more_vert</span></button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Estado vacío -->
+          <div id="records-empty-view" hidden class="p-gutter-xl flex flex-col items-center justify-center text-center gap-gutter-md">
+            <div class="w-16 h-16 rounded-full bg-primary-container text-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[32px]" aria-hidden="true">folder_open</span>
+            </div>
+            <div class="max-w-md">
+              <h3 class="font-headline text-title-lg text-on-surface">Aún no hay formularios registrados</h3>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">
+                Crea tu primer registro para comenzar a llenar el Plan de Actividad y la Solicitud de Pago de tu organización.
+              </p>
+            </div>
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-2 px-gutter-md py-2.5 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              <span data-design-text-token="label-lg">Crear primer registro</span>
+            </button>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function toggleDashboardState(mode) {
+      const table = document.getElementById('records-table-view');
+      const empty = document.getElementById('records-empty-view');
+      const tabData = document.getElementById('tab-data');
+      const tabEmpty = document.getElementById('tab-empty');
+      if (mode === 'empty') {
+        table.hidden = true;
+        empty.hidden = false;
+        tabEmpty.className = 'px-3 py-1 rounded-sm bg-surface text-on-surface font-label text-label-sm font-medium shadow-sm';
+        tabData.className = 'px-3 py-1 rounded-sm text-on-surface-variant hover:text-on-surface font-label text-label-sm font-medium';
+      } else {
+        table.hidden = false;
+        empty.hidden = true;
+        tabData.className = 'px-3 py-1 rounded-sm bg-surface text-on-surface font-label text-label-sm font-medium shadow-sm';
+        tabEmpty.className = 'px-3 py-1 rounded-sm text-on-surface-variant hover:text-on-surface font-label text-label-sm font-medium';
+      }
+    }
+  </script>
+
+
+</body></html>

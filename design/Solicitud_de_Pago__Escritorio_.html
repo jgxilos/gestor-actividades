@@ -1,0 +1,412 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solicitud de Pago — Gestión de Formularios – Estaca Valencia Los Sauces</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="10ddd8005d34d5dd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A5F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#001C3B',
+        'primary-hover': '#133155',
+        'accent': '#C9A227',
+        'on-accent': '#171000',
+        'accent-container': '#FFEFCE',
+        'on-accent-container': '#3D2E00',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-variant': '#F1F5F9',
+        'on-surface-variant': '#475569',
+        'surface-readonly': '#EFF4F9',
+        'on-surface-readonly': '#334155',
+        'outline': '#CBD5E1',
+        'outline-variant': '#E2E8F0',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+        'info': '#1D4ED8',
+        'on-info': '#FFFFFF',
+        'info-container': '#DBEAFE',
+        'on-info-container': '#1E3A8A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md-mobile': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col">
+
+  <!-- Barra superior fija -->
+  <header class="h-16 bg-surface border-b border-outline-variant sticky top-0 z-30 px-gutter-lg flex items-center justify-between gap-gutter-md">
+    <div class="flex items-center gap-gutter-sm">
+      <div class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center relative shrink-0">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance</span>
+        <span class="w-2 h-2 rounded-full bg-accent absolute -top-0.5 -right-0.5 ring-2 ring-surface" aria-hidden="true"></span>
+      </div>
+      <div class="flex flex-col">
+        <span class="font-headline text-title-md text-primary leading-tight">Gestión de Formularios</span>
+        <span class="font-label text-label-sm text-on-surface-variant">Estaca Valencia Los Sauces</span>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-gutter-md">
+      <div class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-variant border border-outline-variant">
+        <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Guardado reciente" class="inline-block w-2 h-2 rounded-full bg-success"></span>
+        <span class="font-label text-label-sm text-on-surface-variant">Guardado hace 2 min</span>
+      </div>
+
+      <button type="button" class="flex items-center gap-2.5 pl-2 pr-3 py-1.5 rounded-full hover:bg-surface-variant transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <span class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container font-label text-label-md font-semibold flex items-center justify-center">CM</span>
+        <div class="text-left hidden md:block">
+          <p class="font-label text-label-md text-on-surface leading-tight">Carlos Mendoza</p>
+          <p class="font-label text-label-sm text-on-surface-variant leading-tight">Barrio Morón</p>
+        </div>
+        <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">expand_more</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="flex flex-1 min-h-screen">
+    <!-- Barra lateral izquierda -->
+    <aside class="hidden lg:flex w-64 shrink-0 bg-surface border-r border-outline-variant min-h-screen flex-col justify-between p-gutter-md">
+      <nav aria-label="Navegación principal" class="flex flex-col gap-1">
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_note</span>
+          <span>Plan de Actividad</span>
+        </a>
+        <a href="#" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg font-semibold">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+          <span>Solicitud de Pago</span>
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">print</span>
+          <span>Vista previa e impresión</span>
+        </a>
+      </nav>
+
+      <div class="p-3 rounded-lg bg-surface-readonly border border-dashed border-outline">
+        <p class="font-label text-label-sm font-medium text-on-surface-readonly">Unidad activa</p>
+        <p class="font-body text-body-md text-on-surface font-medium mt-0.5">Barrio Morón</p>
+        <p class="font-label text-label-sm text-on-surface-variant">Estaca Valencia Los Sauces</p>
+      </div>
+    </aside>
+
+    <!-- Área de contenido principal -->
+    <main class="flex-1 min-w-0 p-gutter-lg lg:p-gutter-xl pb-24">
+      <div class="max-w-5xl mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- Breadcrumb + Encabezado -->
+        <div class="flex flex-col gap-gutter-sm">
+          <nav aria-label="Ruta de navegación" class="flex items-center gap-1.5 font-label text-label-sm text-on-surface-variant">
+            <a href="#" class="hover:text-primary">Panel de control</a>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">chevron_right</span>
+            <span class="text-on-surface font-medium">Solicitud de Pago</span>
+          </nav>
+          <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+            <div>
+              <h1 class="font-headline text-headline-lg text-primary">Solicitud de Pago</h1>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">
+                Formulario de Solicitud / Aprobación de Pago en Bolívares (VES). Adjuntar recibos y facturas de respaldo.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-2 px-gutter-md py-2 rounded bg-surface text-primary border border-outline hover:bg-surface-variant font-label text-label-lg">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">save</span>
+                <span data-design-text-token="label-lg">Guardar borrador</span>
+              </button>
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-2 px-gutter-md py-2 rounded bg-surface text-primary border border-outline hover:bg-surface-variant font-label text-label-lg">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-lg">Vista previa</span>
+              </button>
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-2 px-gutter-md py-2 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">print</span>
+                <span data-design-text-token="label-lg">Imprimir / Exportar PDF</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sección 1: Datos de la organización (con dropdown abierto) -->
+        <section class="bg-surface rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <header class="border-b border-outline-variant pb-3">
+            <h2 class="font-headline text-title-lg text-on-surface">1. Datos de la organización</h2>
+          </header>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-start">
+            <!-- Dropdown de organización abierto para enseñar el estado -->
+            <div data-component-id="select-custom" data-component-type="select" data-component-variant="custom" class="relative flex flex-col gap-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span id="org-select-label" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nombre de la organización</span>
+                <span title="Sincronizado con Plan de Actividad" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">
+                  <span class="material-symbols-outlined text-[13px]" aria-hidden="true">link</span>
+                  <span>Sincronizado</span>
+                </span>
+              </div>
+              <button type="button" role="combobox" aria-haspopup="listbox" aria-expanded="true" aria-labelledby="org-select-label" aria-controls="org-select-listbox" aria-activedescendant="org-opt-1" class="w-full flex items-center justify-between rounded border border-primary bg-surface px-3 py-2 font-body text-body-md text-on-surface ring-2 ring-primary/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="body-md">Sociedad de Socorro</span>
+                <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">expand_less</span>
+              </button>
+              <ul id="org-select-listbox" role="listbox" aria-labelledby="org-select-label" class="w-full rounded-lg border border-outline bg-surface shadow-md py-1 divide-y divide-outline-variant/40">
+                <li id="org-opt-1" role="option" aria-selected="true" class="flex items-center justify-between px-3 py-2 bg-primary-container text-on-primary-container font-label text-label-md font-semibold cursor-pointer">
+                  <span>Sociedad de Socorro</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span>
+                </li>
+                <li id="org-opt-2" role="option" aria-selected="false" class="px-3 py-2 font-body text-body-md text-on-surface hover:bg-surface-variant cursor-pointer">Cuórum de Élderes</li>
+                <li id="org-opt-3" role="option" aria-selected="false" class="px-3 py-2 font-body text-body-md text-on-surface hover:bg-surface-variant cursor-pointer">Primaria</li>
+                <li id="org-opt-4" role="option" aria-selected="false" class="px-3 py-2 font-body text-body-md text-on-surface hover:bg-surface-variant cursor-pointer">Hombres Jóvenes</li>
+                <li id="org-opt-5" role="option" aria-selected="false" class="px-3 py-2 font-body text-body-md text-on-surface hover:bg-surface-variant cursor-pointer">Mujeres Jóvenes</li>
+                <li id="org-opt-6" role="option" aria-selected="false" class="px-3 py-2 font-body text-body-md text-on-surface hover:bg-surface-variant cursor-pointer">Jóvenes Adultos Solteros &#34;JAS&#34;</li>
+                <li id="org-opt-7" role="option" aria-selected="false" class="px-3 py-2 font-body text-body-md text-on-surface hover:bg-surface-variant cursor-pointer">Obispado</li>
+              </ul>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nombre y Apellido del Líder</span>
+                <input type="text" value="Elena Rodríguez de Pérez" class="w-full rounded border border-outline bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Monto de adelanto (VES)</span>
+                <input type="text" value="Bs. 4.000,00" class="w-full rounded border border-outline bg-surface px-3 py-2 font-mono text-mono-md tabular-nums text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Propósito del gasto</span>
+                  <span title="Sincronizado con Plan de Actividad" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">
+                    <span class="material-symbols-outlined text-[13px]" aria-hidden="true">link</span>
+                    <span>Sincronizado</span>
+                  </span>
+                </span>
+                <textarea rows="3" class="w-full rounded border border-outline bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">Fortalecer a las hermanas y familias del Barrio Morón mediante un taller práctico de autosuficiencia del hogar y preparación temporal.</textarea>
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sección 2: Detalle de gastos (Tabla editable en VES) -->
+        <section class="bg-surface rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex flex-wrap items-center justify-between gap-2 border-b border-outline-variant pb-3">
+            <div>
+              <h2 class="font-headline text-title-lg text-on-surface">2. Detalle de gastos (VES)</h2>
+              <p class="font-body text-body-md text-on-surface-variant">El importe se calcula automáticamente en Bolívares según cantidad y precio unitario.</p>
+            </div>
+            <button type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-outline bg-surface text-primary hover:bg-surface-variant font-label text-label-md">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+              <span>+ Agregar fila</span>
+            </button>
+          </header>
+
+          <div class="overflow-x-auto border border-outline-variant rounded-lg">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface-variant border-b border-outline-variant">
+                <tr>
+                  <th scope="col" class="px-3 py-2.5 font-label text-label-md text-on-surface-variant">Descripción</th>
+                  <th scope="col" class="px-3 py-2.5 font-label text-label-md text-on-surface-variant w-24 text-right">Cantidad</th>
+                  <th scope="col" class="px-3 py-2.5 font-label text-label-md text-on-surface-variant w-40 text-right">Precio unitario (VES)</th>
+                  <th scope="col" class="px-3 py-2.5 font-label text-label-md text-on-surface-variant w-40 text-right">Importe (VES)</th>
+                  <th scope="col" class="px-3 py-2.5 font-label text-label-md text-on-surface-variant w-12"></th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-variant">
+                <tr>
+                  <td class="p-2.5"><input type="text" value="Combo de galletas y jugos (Dist. Los Sauces)" class="w-full rounded border border-outline px-2.5 py-1.5 font-body text-body-md"></td>
+                  <td class="p-2.5"><input type="number" value="45" class="w-full rounded border border-outline px-2.5 py-1.5 font-mono text-mono-md tabular-nums text-right"></td>
+                  <td class="p-2.5"><input type="text" value="Bs. 50,00" class="w-full rounded border border-outline px-2.5 py-1.5 font-mono text-mono-md tabular-nums text-right"></td>
+                  <td class="p-2.5"><input type="text" value="Bs. 2.250,00" readonly class="w-full rounded border border-dashed border-outline bg-surface-readonly px-2.5 py-1.5 font-mono text-mono-md tabular-nums text-on-surface-readonly text-right"></td>
+                  <td class="p-2.5 text-center"><button type="button" aria-label="Eliminar fila" class="p-1 rounded text-on-surface-variant hover:text-error hover:bg-error-container"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span></button></td>
+                </tr>
+                <tr>
+                  <td class="p-2.5"><input type="text" value="Guías impresas a color (Papelería Central)" class="w-full rounded border border-outline px-2.5 py-1.5 font-body text-body-md"></td>
+                  <td class="p-2.5"><input type="number" value="20" class="w-full rounded border border-outline px-2.5 py-1.5 font-mono text-mono-md tabular-nums text-right"></td>
+                  <td class="p-2.5"><input type="text" value="Bs. 40,00" class="w-full rounded border border-outline px-2.5 py-1.5 font-mono text-mono-md tabular-nums text-right"></td>
+                  <td class="p-2.5"><input type="text" value="Bs. 800,00" readonly class="w-full rounded border border-dashed border-outline bg-surface-readonly px-2.5 py-1.5 font-mono text-mono-md tabular-nums text-on-surface-readonly text-right"></td>
+                  <td class="p-2.5 text-center"><button type="button" aria-label="Eliminar fila" class="p-1 rounded text-on-surface-variant hover:text-error hover:bg-error-container"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span></button></td>
+                </tr>
+                <tr>
+                  <td class="p-2.5"><input type="text" value="Insumos para demostración práctica" class="w-full rounded border border-outline px-2.5 py-1.5 font-body text-body-md"></td>
+                  <td class="p-2.5"><input type="number" value="4" class="w-full rounded border border-outline px-2.5 py-1.5 font-mono text-mono-md tabular-nums text-right"></td>
+                  <td class="p-2.5"><input type="text" value="Bs. 200,00" class="w-full rounded border border-outline px-2.5 py-1.5 font-mono text-mono-md tabular-nums text-right"></td>
+                  <td class="p-2.5"><input type="text" value="Bs. 800,00" readonly class="w-full rounded border border-dashed border-outline bg-surface-readonly px-2.5 py-1.5 font-mono text-mono-md tabular-nums text-on-surface-readonly text-right"></td>
+                  <td class="p-2.5 text-center"><button type="button" aria-label="Eliminar fila" class="p-1 rounded text-on-surface-variant hover:text-error hover:bg-error-container"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span></button></td>
+                </tr>
+              </tbody>
+              <tfoot class="bg-primary-container/50 border-t border-outline">
+                <tr>
+                  <td colspan="3" class="px-3 py-3 font-label text-label-lg font-bold text-on-surface text-right">Total:</td>
+                  <td class="px-3 py-3 font-mono text-title-md font-bold tabular-nums text-primary text-right">Bs. 3.850,00</td>
+                  <td></td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </section>
+
+        <!-- Sección 3: Firmas, Fechas y Reconciliación -->
+        <section class="bg-surface rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <header class="border-b border-outline-variant pb-3">
+            <h2 class="font-headline text-title-lg text-on-surface">3. Firmas, fechas y reconciliación</h2>
+          </header>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Fecha de firma del obispo</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined text-[18px] text-primary absolute left-3 pointer-events-none" aria-hidden="true">calendar_today</span>
+                  <input type="text" value="18/01/2027" class="w-full rounded border border-outline bg-surface pl-10 pr-3 py-2 font-mono text-mono-md tabular-nums text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+                </div>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Fecha del cobrador</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">event_available</span>
+                  <input type="text" value="18/01/2027" class="w-full rounded border border-dashed border-outline bg-surface-readonly pl-10 pr-3 py-2 font-mono text-mono-md tabular-nums text-on-surface-readonly focus:border-primary focus:bg-surface focus:border-solid focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                </div>
+                <span class="font-label text-label-sm text-on-surface-variant">Se copia automáticamente de la fecha del obispo; puedes modificarla.</span>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nombre del Cobrador</span>
+                <input type="text" value="Elena Rodríguez de Pérez" class="w-full rounded border border-outline bg-surface px-3 py-2 font-body text-body-md text-on-surface">
+              </label>
+            </div>
+
+            <!-- Reconciliación del Adelanto -->
+            <div class="p-gutter-md rounded-lg bg-surface-variant/60 border border-outline-variant flex flex-col gap-3">
+              <h3 class="font-headline text-title-md text-on-surface">Reconciliación del adelanto después de la compra</h3>
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md text-on-surface-variant">Monto de adelanto:</span>
+                <span class="font-mono text-mono-md tabular-nums text-on-surface">Bs. 4.000,00</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md text-on-surface-variant">Total de gastos:</span>
+                <span class="font-mono text-mono-md tabular-nums text-on-surface">Bs. 3.850,00</span>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-outline">
+                <span class="font-label text-label-lg font-semibold text-on-surface">Saldo debido (a devolver):</span>
+                <span class="font-mono text-title-md font-bold tabular-nums text-success">Bs. 150,00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-md pt-4 border-t border-outline-variant">
+            <div class="flex flex-col gap-2">
+              <div class="h-10 border-b border-on-surface-variant/60"></div>
+              <span class="font-label text-label-sm text-on-surface-variant text-center">Firma del Obispo</span>
+            </div>
+            <div class="flex flex-col gap-2">
+              <div class="h-10 border-b border-on-surface-variant/60"></div>
+              <span class="font-label text-label-sm text-on-surface-variant text-center">Secretario del Barrio</span>
+            </div>
+            <div class="flex flex-col gap-2">
+              <div class="h-10 border-b border-on-surface-variant/60"></div>
+              <span class="font-label text-label-sm text-on-surface-variant text-center">Firma del Cobrador</span>
+            </div>
+            <div class="flex flex-col gap-2">
+              <div class="h-10 border-b border-on-surface-variant/60"></div>
+              <span class="font-label text-label-sm text-on-surface-variant text-center">Auditor de Estaca</span>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Toast "Borrador guardado" -->
+  <div role="status" aria-live="polite" data-component-id="toast-success" data-component-type="toast" data-component-variant="success" class="fixed bottom-6 right-6 z-40 inline-flex items-center gap-gutter-sm px-gutter-md py-3 rounded-lg bg-surface border border-success/40 shadow-lg text-on-surface">
+    <span class="material-symbols-outlined text-[20px] text-success" aria-hidden="true">check_circle</span>
+    <span data-design-text-token="body-md" class="font-body text-body-md font-medium">Borrador guardado</span>
+    <button type="button" aria-label="Cerrar notificación" class="ml-2 p-1 rounded text-on-surface-variant hover:bg-surface-variant">
+      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">close</span>
+    </button>
+  </div>
+
+
+</body></html>
