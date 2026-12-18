@@ -10,6 +10,7 @@ import {
   round2,
   safeNumber,
 } from '../../utils/formatters';
+import { generateFormsPdf } from '../../utils/pdfGenerator';
 
 interface PrintPreviewViewProps {
   record: ActivityFormRecord;
@@ -18,6 +19,9 @@ interface PrintPreviewViewProps {
   onNavigate: (route: RouteView, options?: { focusMissing?: boolean }) => void;
   onMarkPrinted: () => void;
   onNotifyPdfTip: () => void;
+  onNotifyPrintUnavailable?: () => void;
+  onNotifyPdfExported?: (pageCount: number) => void;
+  onNotifyPdfError?: () => void;
 }
 
 const HalfPaymentSheet: React.FC<{ record: ActivityFormRecord }> = ({ record }) => {
@@ -303,6 +307,9 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
   onNavigate,
   onMarkPrinted,
   onNotifyPdfTip,
+  onNotifyPrintUnavailable,
+  onNotifyPdfExported,
+  onNotifyPdfError,
 }) => {
   const [previewTab, setPreviewTab] = useState<'ambos' | 'plan' | 'pago'>(
     printOptions.includeBoth ? 'ambos' : 'plan'
@@ -329,14 +336,44 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
     });
   };
 
+  const executePdfDownload = (notifyAsFallback: boolean) => {
+    try {
+      const { pageCount } = generateFormsPdf(record, printOptions, previewTab);
+      onMarkPrinted();
+      if (notifyAsFallback) {
+        onNotifyPrintUnavailable?.();
+      } else if (onNotifyPdfExported) {
+        onNotifyPdfExported(pageCount);
+      } else {
+        onNotifyPdfTip();
+      }
+    } catch {
+      onNotifyPdfError?.();
+    }
+  };
+
   const executePrint = (mode: 'print' | 'pdf') => {
     if (mode === 'pdf') {
-      onNotifyPdfTip();
+      executePdfDownload(false);
+      return;
     }
+
+    let triggered = false;
+    if (typeof window !== 'undefined' && typeof window.print === 'function') {
+      try {
+        window.print();
+        triggered = true;
+      } catch {
+        triggered = false;
+      }
+    }
+
+    if (!triggered) {
+      executePdfDownload(true);
+      return;
+    }
+
     onMarkPrinted();
-    setTimeout(() => {
-      window.print();
-    }, 120);
   };
 
   const handleRequestPrint = (mode: 'print' | 'pdf') => {
@@ -364,10 +401,26 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
 
   const pageMarginCss = printOptions.margins === 'narrow' ? '10mm' : '15mm';
   const pageSizeCss = `${printOptions.pageSize === 'letter' ? 'letter' : 'A4'} ${printOptions.orientation}`;
+  const printSheetHeight =
+    printOptions.pageSize === 'letter'
+      ? printOptions.orientation === 'landscape'
+        ? printOptions.margins === 'narrow'
+          ? '7.4in'
+          : '7.0in'
+        : printOptions.margins === 'narrow'
+          ? '9.9in'
+          : '9.45in'
+      : printOptions.orientation === 'landscape'
+        ? printOptions.margins === 'narrow'
+          ? '182mm'
+          : '172mm'
+        : printOptions.margins === 'narrow'
+          ? '269mm'
+          : '259mm';
 
   return (
-    <div className="max-w-[1380px] mx-auto flex flex-col gap-4">
-      <style>{`@page { size: ${pageSizeCss}; margin: ${pageMarginCss}; }`}</style>
+    <div className="print-wrapper max-w-[1380px] mx-auto flex flex-col gap-4">
+      <style>{`@page { size: ${pageSizeCss}; margin: ${pageMarginCss}; } @media print { :root { --print-sheet-height: ${printSheetHeight}; } }`}</style>
 
       {/* Encabezado y acciones */}
       <div className="no-print flex flex-wrap items-center justify-between gap-4">
@@ -394,7 +447,7 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
           <button
             type="button"
             onClick={() => handleRequestPrint('pdf')}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface text-primary border border-outline hover:bg-surface-variant font-label text-[14px] font-medium"
+            className="touch-manipulation inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface text-primary border border-outline hover:bg-surface-variant font-label text-[14px] font-medium"
           >
             <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
               picture_as_pdf
@@ -404,7 +457,7 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
           <button
             type="button"
             onClick={() => handleRequestPrint('print')}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary text-on-primary hover:bg-primary-hover font-label text-[14px] font-medium"
+            className="touch-manipulation inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary text-on-primary hover:bg-primary-hover font-label text-[14px] font-medium"
           >
             <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
               print
@@ -492,7 +545,7 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
       </div>
 
       {/* Layout de Previsualización + Panel de Opciones */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div className="print-grid grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         {/* Área central tipo hoja de papel tamaño Carta completa sin scrollbars */}
         <div className="print-container lg:col-span-9 bg-surface-variant p-3 sm:p-5 lg:p-6 rounded-xl border border-outline-variant flex flex-col items-center gap-6 overflow-visible">
           {(previewTab === 'ambos' || previewTab === 'plan') && (
@@ -506,7 +559,7 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
                 } bg-white border border-outline-variant shadow-md px-6 pt-8 pb-8 sm:px-10 sm:pt-10 sm:pb-10 text-black flex flex-col justify-between gap-2 text-[11px] leading-[1.28]`}
               >
                 <div className="flex flex-col gap-2">
-                  <header className="text-center pt-1">
+                  <header className="text-center pt-1 print:pt-0">
                     <h2 className="font-headline text-[16px] font-bold italic uppercase tracking-wide text-black">
                       PLAN DE ACTIVIDAD
                     </h2>
@@ -677,7 +730,7 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
                 </div>
 
                 {/* Firmas y pie de página */}
-                <div className="pt-2 pb-4 flex flex-col gap-2.5">
+                <div className="pt-2 pb-4 print:pb-1 flex flex-col gap-2.5">
                   <p className="text-center font-bold italic">FIRMAS</p>
                   <div className="grid grid-cols-3 gap-6 text-center">
                     <div>
@@ -693,7 +746,7 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
                       <span className="font-semibold">Obispo / Presidente</span>
                     </div>
                   </div>
-                  <div className="text-right font-mono text-[10px] pt-2">1</div>
+                  <div className="text-right font-mono text-[10px] pt-2 print:pt-0.5">1</div>
                 </div>
               </article>
 
@@ -706,7 +759,7 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
                 } bg-white border border-outline-variant shadow-md px-6 pt-8 pb-8 sm:px-10 sm:pt-10 sm:pb-10 text-black flex flex-col justify-between gap-2 text-[11px] leading-[1.28]`}
               >
                 <div className="flex flex-col gap-2.5">
-                  <header className="text-center pt-1">
+                  <header className="text-center pt-1 print:pt-0">
                     <h2 className="font-headline text-[16px] font-bold italic uppercase tracking-wide text-black">
                       PLAN DE ACTIVIDAD
                     </h2>
@@ -862,7 +915,7 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
                 </div>
 
                 {/* Firmas y pie de página */}
-                <div className="pt-2 pb-5 flex flex-col gap-2.5">
+                <div className="pt-2 pb-5 print:pb-1 flex flex-col gap-2.5">
                   <p className="text-center font-bold italic">FIRMAS</p>
                   <div className="grid grid-cols-3 gap-6 text-center">
                     <div>
@@ -878,7 +931,7 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
                       <span className="font-semibold">Obispo / Presidente</span>
                     </div>
                   </div>
-                  <div className="text-right font-mono text-[10px] pt-2">2</div>
+                  <div className="text-right font-mono text-[10px] pt-2 print:pt-0.5">2</div>
                 </div>
               </article>
             </>
@@ -980,7 +1033,7 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
           <button
             type="button"
             onClick={() => handleRequestPrint('print')}
-            className="mt-2 w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-primary text-on-primary hover:bg-primary-hover font-label text-[14px] font-semibold shadow-sm transition-colors"
+            className="touch-manipulation mt-2 w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-primary text-on-primary hover:bg-primary-hover font-label text-[14px] font-semibold shadow-sm transition-colors"
           >
             <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
               print
@@ -1045,10 +1098,10 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
               <button
                 type="button"
                 onClick={() => {
-                  setValidationModalOpen(false);
                   executePrint(pendingAction);
+                  setValidationModalOpen(false);
                 }}
-                className="px-4 py-2 rounded-lg border border-outline text-on-surface hover:bg-surface-variant text-[13px] font-medium"
+                className="touch-manipulation px-4 py-2 rounded-lg border border-outline text-on-surface hover:bg-surface-variant text-[13px] font-medium"
               >
                 Imprimir de todos modos
               </button>

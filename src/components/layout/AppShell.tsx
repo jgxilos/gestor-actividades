@@ -80,7 +80,7 @@ export const AppShell: React.FC<AppShellProps> = ({
   const savedLabel = hasUnsavedChanges ? 'Cambios sin guardar' : `Guardado ${formatRelativeTime(lastSavedAt).toLowerCase()}`;
 
   return (
-    <div className="min-h-screen flex flex-col bg-background text-on-background">
+    <div className="print-shell min-h-screen flex flex-col bg-background text-on-background">
       {/* Barra superior fija */}
       <header className="no-print h-14 lg:h-16 bg-surface border-b border-outline-variant sticky top-0 z-30 px-4 lg:px-6 flex items-center justify-between gap-4">
         <button
@@ -354,7 +354,7 @@ export const AppShell: React.FC<AppShellProps> = ({
         </div>
       )}
 
-      <div className="flex flex-1 min-h-0">
+      <div className="print-body flex flex-1 min-h-0">
         {/* Barra lateral izquierda escritorio */}
         <aside className="no-print hidden lg:flex w-64 shrink-0 bg-surface border-r border-outline-variant flex-col justify-between p-4">
           <div className="flex flex-col gap-4">
@@ -409,7 +409,7 @@ export const AppShell: React.FC<AppShellProps> = ({
         </aside>
 
         {/* Área de contenido principal */}
-        <main className="flex-1 min-w-0 p-4 lg:p-8 pb-28 lg:pb-12">{children}</main>
+        <main className="print-main flex-1 min-w-0 p-4 lg:p-8 pb-28 lg:pb-12">{children}</main>
       </div>
 
       {/* Navegación inferior móvil */}

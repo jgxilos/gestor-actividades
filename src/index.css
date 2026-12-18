@@ -102,9 +102,35 @@
 }
 
 @media print {
+  html,
   body {
+    margin: 0 !important;
+    padding: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
     background: #FFFFFF !important;
     color: #0F172A !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  #root,
+  .print-shell,
+  .print-body,
+  .print-main,
+  .print-wrapper,
+  .print-grid {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    max-width: none !important;
+    width: 100% !important;
+    border: none !important;
+    background: transparent !important;
+    gap: 0 !important;
+    overflow: visible !important;
   }
 
   .no-print {
@@ -112,10 +138,14 @@
   }
 
   .print-container {
+    display: block !important;
     padding: 0 !important;
     margin: 0 !important;
+    gap: 0 !important;
+    width: 100% !important;
     background: transparent !important;
     border: none !important;
+    overflow: visible !important;
   }
 
   .print-sheet {
@@ -125,24 +155,30 @@
     width: 100% !important;
     margin: 0 !important;
     padding: 0 !important;
+    aspect-ratio: auto !important;
+    box-sizing: border-box !important;
     break-after: page;
     page-break-after: always;
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
 
+  .print-sheet:last-of-type,
   .print-sheet:last-child {
-    break-after: auto;
-    page-break-after: auto;
+    break-after: auto !important;
+    page-break-after: auto !important;
   }
 
   .letter-sheet,
   .letter-payment-sheet {
-    min-height: 9.7in;
-    max-height: 10.3in;
+    height: var(--print-sheet-height, 9.45in) !important;
+    min-height: 0 !important;
+    max-height: var(--print-sheet-height, 9.45in) !important;
     display: flex !important;
     flex-direction: column !important;
     justify-content: space-between !important;
+    overflow: hidden !important;
     break-inside: avoid;
     page-break-inside: avoid;
-    overflow: visible !important;
   }
 }

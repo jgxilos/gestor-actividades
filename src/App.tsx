@@ -330,6 +330,26 @@ export default function App() {
           onNotifyPdfTip={() =>
             showToast('Selecciona «Guardar como PDF» en el diálogo de impresión.', 'info')
           }
+          onNotifyPdfExported={(pageCount) =>
+            showToast(
+              `PDF generado y descargado (${pageCount} ${pageCount === 1 ? 'página' : 'páginas'} en formato ${
+                printOptions.pageSize === 'letter' ? 'Carta' : 'A4'
+              }).`,
+              'success'
+            )
+          }
+          onNotifyPrintUnavailable={() =>
+            showToast(
+              'La vista previa bloquea el diálogo de impresión, así que se descargó el PDF oficial listo para imprimir.',
+              'info'
+            )
+          }
+          onNotifyPdfError={() =>
+            showToast(
+              'No se pudo generar el archivo PDF en este navegador. Intenta desde «Imprimir» o abre la app en una pestaña nueva.',
+              'info'
+            )
+          }
         />
       )}
 
