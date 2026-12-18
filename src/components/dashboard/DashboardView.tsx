@@ -328,38 +328,40 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               </div>
             )}
 
-            <div
-              className="inline-flex rounded-lg bg-surface-variant p-1 border border-outline-variant"
-              role="tablist"
-              aria-label="Vista de registros"
-            >
-              <button
-                type="button"
-                role="tab"
-                aria-selected={viewMode === 'data' && records.length > 0}
-                onClick={() => setViewMode('data')}
-                className={`px-3 py-1 rounded text-[12px] font-medium transition-colors whitespace-nowrap ${
-                  viewMode === 'data' && records.length > 0
-                    ? 'bg-surface text-on-surface shadow-sm'
-                    : 'text-on-surface-variant hover:text-on-surface'
-                }`}
+            {records.length > 0 && (
+              <div
+                className="inline-flex rounded-lg bg-surface-variant p-1 border border-outline-variant"
+                role="tablist"
+                aria-label="Vista de registros"
               >
-                Con registros ({records.length})
-              </button>
-              <button
-                type="button"
-                role="tab"
-                aria-selected={showEmpty}
-                onClick={() => setViewMode('empty')}
-                className={`px-3 py-1 rounded text-[12px] font-medium transition-colors whitespace-nowrap ${
-                  showEmpty
-                    ? 'bg-surface text-on-surface shadow-sm'
-                    : 'text-on-surface-variant hover:text-on-surface'
-                }`}
-              >
-                Estado vacío
-              </button>
-            </div>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={viewMode === 'data'}
+                  onClick={() => setViewMode('data')}
+                  className={`px-3 py-1 rounded text-[12px] font-medium transition-colors whitespace-nowrap ${
+                    viewMode === 'data'
+                      ? 'bg-surface text-on-surface shadow-sm'
+                      : 'text-on-surface-variant hover:text-on-surface'
+                  }`}
+                >
+                  Con registros ({records.length})
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={showEmpty}
+                  onClick={() => setViewMode('empty')}
+                  className={`px-3 py-1 rounded text-[12px] font-medium transition-colors whitespace-nowrap ${
+                    showEmpty
+                      ? 'bg-surface text-on-surface shadow-sm'
+                      : 'text-on-surface-variant hover:text-on-surface'
+                  }`}
+                >
+                  Estado vacío
+                </button>
+              </div>
+            )}
           </div>
         </div>
 

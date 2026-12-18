@@ -336,6 +336,21 @@ export const AppShell: React.FC<AppShellProps> = ({
               );
             })}
           </nav>
+          <div className="pt-2 border-t border-outline-variant">
+            <button
+              type="button"
+              onClick={() => {
+                onResetDemoData();
+                setMobileMenuOpen(false);
+              }}
+              className="w-full flex items-center gap-2 px-3 py-2 rounded text-left text-[13px] text-on-surface-variant hover:bg-surface-variant hover:text-primary"
+            >
+              <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
+                restart_alt
+              </span>
+              <span>Restaurar datos iniciales</span>
+            </button>
+          </div>
         </div>
       )}
 

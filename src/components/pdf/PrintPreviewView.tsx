@@ -148,11 +148,11 @@ const HalfPaymentSheet: React.FC<{ record: ActivityFormRecord }> = ({ record }) 
       {/* Tabla de productos o servicios */}
       <table className="w-full border-x border-b border-black border-collapse table-fixed">
         <colgroup>
-          <col className="w-[17.5%]" />
-          <col className="w-[52%]" />
+          <col className="w-[17%]" />
+          <col className="w-[45.5%]" />
           <col className="w-[8.5%]" />
-          <col className="w-[11%]" />
-          <col className="w-[11%]" />
+          <col className="w-[14.5%]" />
+          <col className="w-[14.5%]" />
         </colgroup>
         <thead>
           <tr className="border-b border-black text-center font-bold bg-[#D9D9D9]">
@@ -186,10 +186,10 @@ const HalfPaymentSheet: React.FC<{ record: ActivityFormRecord }> = ({ record }) 
                 <td className="px-1 py-0 border-r border-black font-mono text-center tabular-nums">
                   {item.quantity}
                 </td>
-                <td className="px-1 py-0 border-r border-black font-mono text-right tabular-nums">
+                <td className="px-1 py-0 border-r border-black font-mono text-right tabular-nums whitespace-nowrap">
                   {formatVES(est)}
                 </td>
-                <td className="px-1 py-0 font-mono text-right tabular-nums">
+                <td className="px-1 py-0 font-mono text-right tabular-nums whitespace-nowrap">
                   {formatVES(real)}
                 </td>
               </tr>
@@ -212,10 +212,10 @@ const HalfPaymentSheet: React.FC<{ record: ActivityFormRecord }> = ({ record }) 
               Totales:
             </td>
             <td className="px-1 py-0 border-r border-black bg-[#D9D9D9]" />
-            <td className="px-1 py-0 border-r border-black font-mono text-right tabular-nums">
+            <td className="px-1 py-0 border-r border-black font-mono text-right tabular-nums whitespace-nowrap">
               {formatVES(totalEstimated)}
             </td>
-            <td className="px-1 py-0 font-mono text-right tabular-nums">
+            <td className="px-1 py-0 font-mono text-right tabular-nums whitespace-nowrap">
               {formatVES(totalReal)}
             </td>
           </tr>
@@ -646,7 +646,7 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
                             <td className="px-2 py-0 border-r border-black truncate">
                               {row.description}
                             </td>
-                            <td className="px-1.5 py-0 font-mono text-right tabular-nums">
+                            <td className="px-1.5 py-0 font-mono text-right tabular-nums whitespace-nowrap">
                               {formatVES(row.amount)}
                             </td>
                           </tr>
@@ -667,7 +667,7 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
                           >
                             TOTAL de gastos <span className="italic">ANTICIPADOS</span>
                           </td>
-                          <td className="px-1.5 py-0.5 font-mono text-right tabular-nums">
+                          <td className="px-1.5 py-0.5 font-mono text-right tabular-nums whitespace-nowrap">
                             {formatVES(totalAnticipated)}
                           </td>
                         </tr>
@@ -786,11 +786,11 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
                   <div className="pt-1">
                     <table className="w-full text-left border border-black border-collapse table-fixed">
                       <colgroup>
-                        <col className="w-[22%]" />
+                        <col className="w-[20%]" />
                         <col className="w-[28%]" />
                         <col className="w-[13%]" />
-                        <col className="w-[23%]" />
-                        <col className="w-[14%]" />
+                        <col className="w-[22%]" />
+                        <col className="w-[17%]" />
                       </colgroup>
                       <thead>
                         <tr className="border-b border-black">
@@ -829,7 +829,7 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
                             <td className="px-1.5 py-0 border-r border-black truncate">
                               {row.provider}
                             </td>
-                            <td className="px-1.5 py-0 font-mono text-right tabular-nums">
+                            <td className="px-1.5 py-0 font-mono text-right tabular-nums whitespace-nowrap">
                               {formatVES(row.amount)}
                             </td>
                           </tr>
@@ -852,7 +852,7 @@ export const PrintPreviewView: React.FC<PrintPreviewViewProps> = ({
                           >
                             TOTAL de gastos <span className="italic">ACTUALES</span>
                           </td>
-                          <td className="px-1.5 py-0.5 font-mono text-right tabular-nums">
+                          <td className="px-1.5 py-0.5 font-mono text-right tabular-nums whitespace-nowrap">
                             {formatVES(totalActual)}
                           </td>
                         </tr>

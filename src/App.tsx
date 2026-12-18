@@ -7,7 +7,7 @@ import {
   RouteView,
   UserContextState,
 } from './types/forms';
-import { SEED_RECORDS, createBlankRecord } from './data/seedRecords';
+import { createBlankRecord } from './data/seedRecords';
 import { calculateCompletion } from './utils/formatters';
 import { AppShell } from './components/layout/AppShell';
 import { DashboardView } from './components/dashboard/DashboardView';
@@ -16,23 +16,37 @@ import { SolicitudPagoView } from './components/forms/SolicitudPagoView';
 import { PrintPreviewView } from './components/pdf/PrintPreviewView';
 import { Toast, ToastMessage } from './components/ui/Toast';
 
-const STORAGE_KEY_RECORDS = 'los_sauces_forms_records_v1';
-const STORAGE_KEY_ACTIVE = 'los_sauces_forms_active_id_v1';
-const STORAGE_KEY_USER = 'los_sauces_forms_user_v1';
+const STORAGE_KEY_RECORDS = 'los_sauces_forms_records_v2';
+const STORAGE_KEY_ACTIVE = 'los_sauces_forms_active_id_v2';
+const STORAGE_KEY_USER = 'los_sauces_forms_user_v2';
+
+const DEFAULT_USER_CONTEXT: UserContextState = {
+  userName: 'Obispado',
+  initials: 'OB',
+  ward: 'Barrio Morón',
+  stake: 'Estaca Valencia Los Sauces',
+};
+
+const DEFAULT_PRINT_OPTIONS: PrintOptions = {
+  pageSize: 'letter',
+  orientation: 'portrait',
+  margins: 'standard',
+  includeBoth: true,
+};
 
 function loadInitialRecords(): ActivityFormRecord[] {
   try {
     const raw = localStorage.getItem(STORAGE_KEY_RECORDS);
-    if (raw) {
+    if (raw !== null) {
       const parsed = JSON.parse(raw);
-      if (Array.isArray(parsed) && parsed.length > 0) {
+      if (Array.isArray(parsed)) {
         return parsed;
       }
     }
   } catch {
-    // fallback to seed
+    // fallback to empty initial state
   }
-  return SEED_RECORDS;
+  return [];
 }
 
 function loadInitialUser(): UserContextState {
@@ -40,17 +54,17 @@ function loadInitialUser(): UserContextState {
     const raw = localStorage.getItem(STORAGE_KEY_USER);
     if (raw) {
       const parsed = JSON.parse(raw);
-      if (parsed && parsed.ward) return parsed;
+      if (parsed && parsed.ward) {
+        if (parsed.userName === 'Carlos Mendoza') {
+          return { ...parsed, userName: 'Obispado', initials: 'OB' };
+        }
+        return parsed;
+      }
     }
   } catch {
     // fallback
   }
-  return {
-    userName: 'Carlos Mendoza',
-    initials: 'CM',
-    ward: 'Barrio Morón',
-    stake: 'Estaca Valencia Los Sauces',
-  };
+  return DEFAULT_USER_CONTEXT;
 }
 
 export default function App() {
@@ -62,20 +76,15 @@ export default function App() {
     } catch {
       // ignore
     }
-    return SEED_RECORDS[0].id;
+    return '';
   });
   const [activeRoute, setActiveRoute] = useState<RouteView>('dashboard');
   const [userContext, setUserContext] = useState<UserContextState>(loadInitialUser);
-  const [lastSavedAt, setLastSavedAt] = useState<string>(() => new Date(Date.now() - 2 * 60 * 1000).toISOString());
+  const [lastSavedAt, setLastSavedAt] = useState<string>(() => new Date().toISOString());
   const [hasUnsavedChanges, setHasUnsavedChanges] = useState(false);
   const [toast, setToast] = useState<ToastMessage | null>(null);
   const [focusMissingPlan, setFocusMissingPlan] = useState(false);
-  const [printOptions, setPrintOptions] = useState<PrintOptions>({
-    pageSize: 'letter',
-    orientation: 'portrait',
-    margins: 'standard',
-    includeBoth: true,
-  });
+  const [printOptions, setPrintOptions] = useState<PrintOptions>(DEFAULT_PRINT_OPTIONS);
 
   const showToast = useCallback(
     (message: string, tone: ToastMessage['tone'] = 'success') => {
@@ -240,12 +249,24 @@ export default function App() {
   };
 
   const handleResetDemoData = () => {
-    setRecords(SEED_RECORDS);
-    setActiveRecordId(SEED_RECORDS[0].id);
+    try {
+      localStorage.removeItem(STORAGE_KEY_RECORDS);
+      localStorage.removeItem(STORAGE_KEY_ACTIVE);
+      localStorage.removeItem(STORAGE_KEY_USER);
+      localStorage.removeItem('los_sauces_forms_records_v1');
+      localStorage.removeItem('los_sauces_forms_active_id_v1');
+      localStorage.removeItem('los_sauces_forms_user_v1');
+    } catch {
+      // ignore storage errors
+    }
+    setRecords([]);
+    setActiveRecordId('');
+    setUserContext(DEFAULT_USER_CONTEXT);
+    setPrintOptions(DEFAULT_PRINT_OPTIONS);
     setLastSavedAt(new Date().toISOString());
     setHasUnsavedChanges(false);
     handleNavigate('dashboard');
-    showToast('Datos iniciales restaurados', 'info');
+    showToast('Aplicación restablecida a su configuración inicial predeterminada', 'info');
   };
 
   return (
